@@ -38,8 +38,8 @@
         - CANcoder
         - SRX Mag Encoder
     - **Control**
-        - RoboRIO
-        - RoboRIO 2.0
+        - [RoboRIO](https://github.com/Sting-R/FRC-Team-5098/wiki/RoboRIO)
+        - [RoboRIO 2.0](https://github.com/Sting-R/FRC-Team-5098/wiki/RoboRIO-2.0)
     - **Radios**
         - VH-109
         - Open-Mesh

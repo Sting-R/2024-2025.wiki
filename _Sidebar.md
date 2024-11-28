@@ -1,3 +1,19 @@
+- ### Robot Design
+    - **Hardware Layout**
+        - General
+        - Drive System
+        - Control System
+    - **Software**
+        - Features
+    - **Robot Networking**
+        - [Network Overview](https://github.com/Sting-R/FRC-Team-5098/wiki/Network-Overview)
+- ### Getting Started
+    - **Software Installation**
+        - FRC Game Tools
+        - WPILib
+        - Phoenix Framework
+        - Phoenix Tuner X
+        - REV Hardware Client
 - ### Hardware Information
     - **Power Distribution**
         - Power Distribution Panel
@@ -27,12 +43,3 @@
     - **Radios**
         - VH-109
         - Open-Mesh
-- ### Robot Design
-    - **Hardware Layout**
-        - General
-        - Drive System
-        - Control System
-    - **Software**
-        - Features
-    - **Robot Networking**
-        - [Network Overview](https://github.com/Sting-R/FRC-Team-5098/wiki/Network-Overview)

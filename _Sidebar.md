@@ -24,6 +24,9 @@
     - **Control**
         - RoboRIO
         - RoboRIO 2.0
+    - **Radios**
+        - VH-109
+        - Open-Mesh
 - ### Robot Design
     - **Hardware Layout**
         - General

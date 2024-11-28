@@ -20,8 +20,8 @@
         - Power Distribution Hub
         - Voltage Regulator Module
         - Mini Power Module
-        - Radio Power Module
-        - POE Injector Cable
+        - [Radio Power Module](https://github.com/Sting-R/FRC-Team-5098/wiki/Radio-Power-Module)
+        - [POE Injector Cable](https://github.com/Sting-R/FRC-Team-5098/wiki/POE-Injector-Cable)
     - **Motor Controllers**
         - Talon SRX
         - Victor SPX

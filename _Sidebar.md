@@ -32,4 +32,4 @@
     - **Software**
         - Features
     - **Robot Networking**
-        - Network Diagram
+        - [Network Overview](https://github.com/Sting-R/FRC-Team-5098/wiki/Network-Overview)

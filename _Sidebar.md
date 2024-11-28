@@ -10,10 +10,10 @@
 - ### Getting Started
     - **Software Installation**
         - FRC Game Tools
-        - WPILib
+        - [WPILib](https://github.com/Sting-R/FRC-Team-5098/wiki/Installing-WPILib)
         - Phoenix Framework
         - Phoenix Tuner X
-        - REV Hardware Client
+        - [REV Hardware Client](https://github.com/Sting-R/FRC-Team-5098/wiki/Installing-REV-Hardware-Client)
 - ### Hardware Information
     - **Power Distribution**
         - Power Distribution Panel

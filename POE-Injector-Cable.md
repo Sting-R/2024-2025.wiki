@@ -1,4 +1,4 @@
-# POE Injector Cable
+# Overview
 
 > [!CAUTION]
 > This is a non-standard POE injector. It does not comply with any POE standards. As such, this device does not support POE Auto Negotiation like a standard POE network switch does and can permanently damage your device if your device does not support 12V POE. Before powering your device, make sure that the device supports 12V POE and the polarity is correct. Not doing so may *permanently damage* your device. Use with caution.

@@ -23,7 +23,7 @@ The roboRIO is designed with FIRST in mind. This is the main controller that can
 
 # Controlling With Code
 
-### SPI
+### SPI Port
 
 > [!TIP]
 > The SPI Interface has Chip Select lines that tell the connected device to output data when it is selected. Make sure you have the Chip Select on your device set up before you set it up in code! You can have up to 4 devices, with Chip Select 0-3. Each device needs to have a unique Chip Select to not interfere.
@@ -55,7 +55,7 @@ public class SPIGyro {
 }
 ```
 
-### Analog Input
+### Analog Input Headers
 
 **Java**
 
@@ -100,7 +100,7 @@ public class AnalogInputControl {
 }
 ```
 
-### Relay
+### Relay Headers
 
 **Java**
 
@@ -149,7 +149,7 @@ public class RelayControl {
 }
 ```
 
-### Digital Input Output (DIO)
+### Digital Input Output (DIO) Headers
 
 **Java**
 
@@ -225,7 +225,7 @@ public class DIOControl {
     }
 ```
 
-### PWM
+### PWM Headers
 
 **Java**
 
@@ -290,6 +290,169 @@ public class PWMControl {
         pwm.setDisabled();
     }
 }
+```
+
+### Other RoboRIO Controls
+
+**Java**
+
+```java
+import edu.wpi.first.hal.can.CANStatus;
+import edu.wpi.first.wpilibj.RobotController;
+
+public class RoboRIO {
+
+    public double getInputVoltage() {
+        // Returns the input voltage of the RoboRIO
+        return RobotController.getBatteryVoltage();
+    }
+
+    public double getInputCurrent() {
+        // Returns the input current of the RoboRIO
+        return RobotController.getInputCurrent();
+    }
+
+    public double getVoltage3V3() {
+        // Returns the voltage of the 3.3V rail
+        return RobotController.getVoltage3V3();
+    }
+
+    public double getCurrent3V3() {
+        // Returns the current of the 3.3V rail
+        return RobotController.getCurrent3V3();
+    }
+
+    public double getVoltage5V() {
+        // Returns the voltage of the 5V rail
+        return RobotController.getVoltage5V();
+    }
+
+    public double getCurrent5V() {
+        // Returns the current of the 5V rail
+        return RobotController.getCurrent5V();
+    }
+
+    public double getVoltage6V() {
+        // Returns the voltage of the 6V rail
+        return RobotController.getVoltage6V();
+    }
+
+    public double getCurrent6V() {
+        // Returns the current of the 6V rail
+        return RobotController.getCurrent6V();
+    }
+
+    public double getBatteryVoltage() {
+        // Returns the current of the RoboRIO
+        return RobotController.getBatteryVoltage();
+    }
+
+    public boolean getEnabled3V3() {
+        // Returns whether the 3.3V rail is enabled
+        return RobotController.getEnabled3V3();
+    }
+
+    public void setEnabled3V3(final boolean enabled) {
+        // Enables or disables the 3.3V rail
+        RobotController.setEnabled3V3(enabled);
+    }
+
+    public int getFaultCount3V3() {
+        // Returns the fault count of the 3.3V rail
+        return RobotController.getFaultCount3V3();
+    }
+
+    public boolean getEnabled5V() {
+        // Returns whether the 5V rail is enabled
+        return RobotController.getEnabled5V();
+    }
+
+    public void setEnabled5V(final boolean enabled) {
+        // Enables or disables the 5V rail
+        RobotController.setEnabled5V(enabled);
+    }
+
+    public int getFaultCount5V() {
+        // Returns the fault count of the 5V rail
+        return RobotController.getFaultCount5V();
+    }
+
+    public boolean getEnabled6V() {
+        // Returns whether the 6V rail is enabled
+        return RobotController.getEnabled6V();
+    }
+
+    public void setEnabled6V(final boolean enabled) {
+        // Enables or disables the 6V rail
+        RobotController.setEnabled6V(enabled);
+    }
+
+    public int getFaultCount6V() {
+        // Returns the fault count of the 6V rail
+        return RobotController.getFaultCount6V();
+    }
+
+    public boolean isBrownedOut() {
+        // Returns whether the RoboRIO is browned out
+        return RobotController.isBrownedOut();
+    }
+
+    public boolean isSysActive() {
+        // Returns whether outputs are enabled
+        return RobotController.isSysActive();
+    }
+
+    public boolean getUserButton() {
+        // Returns the state of the User button
+
+        // WARNING: Since this is also used for preventing user code from
+        //          running if held for 5 seconds, it is not recommended to
+        //          use this for other purposes.
+        return RobotController.getUserButton();
+    }
+
+    public boolean getRSLState() {
+        // Returns the state of the Robot Signal Light
+        return RobotController.getRSLState();
+    }
+
+    public void setRadioLEDState(final RobotController.RadioLEDState state) {
+        // Sets the radio LED to Off, Green, Orange, or Red
+        RobotController.setRadioLEDState(state);
+    }
+
+    public void setBrownOutVoltage(final double voltage) {
+        // Sets the voltage at which the RoboRIO is considered browned out
+        RobotController.setBrownoutVoltage(voltage);
+    }
+
+    public CANStatus getCANStatus() {
+        // Returns the status of the CAN bus
+        return RobotController.getCANStatus();
+    }
+
+    public double getCPUTemp() {
+        // Returns the temperature of the RoboRIO's CPU
+        return RobotController.getCPUTemp();
+    }
+
+    public int getCommsDisableCount() {
+        // Returns the number of times the robot has been disabled due to
+        // communication loss
+        return RobotController.getCommsDisableCount();
+    }
+
+    public long getFPGARevision() {
+        // Returns the FPGA revision of the RoboRIO
+        return RobotController.getFPGARevision();
+    }
+
+    public String getSerialNumber() {
+        // Returns the serial number of the RoboRIO
+        return RobotController.getSerialNumber();
+    }
+}
+
 ```
 
 # Status Lights

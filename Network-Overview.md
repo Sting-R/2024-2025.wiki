@@ -1,6 +1,6 @@
 # Overview
 
-Since we are using the VH-109 Radio instead of the Open-Mesh Radio, some of the network wiring is a little different. Most notably, there is 3 devices that will be connected directly to the radio. These are the computer (during testing), the RoboRIO, and a network switch that connects to the rest of the devices. This differs from how the Open-Mesh Radio worked where everything ran through the network switch alone, including the RoboRIO and the Radio itself.
+With the updated radio for the 2024-2025 season, Open-Mesh to the VH-109, the network setup is a little different. The main difference here is instead of the RoboRIO and Computer being connected to the network switch, they are instead connected to the radio directly.
 
 The diagram of our current network is displayed below.
 
@@ -35,38 +35,6 @@ flowchart TD
     (172.22.11.1 via USB)"] <-- WiFi --> Radio
     Computer <-- USB --> RoboRIO
     Computer <-- Ethernet --> Radio
-    NetworkSwitch@{ shape: card}
-    Computer@{ shape: tag-proc}
-```
-
-An alternate network diagram with an Open-Mesh Radio (OM5P-AC) is shown below. Note that this is just an alternate and not are current configuration
-
-**Network Diagram with Open-Mesh Radio**
-```mermaid
----
-config:
-  look: classic
-  layout: elk
-  theme: neo-dark
----
-flowchart TD
-    RoboRIO["RoboRIO 2.0
-    (10.50.98.2)
-    (172.22.11.2 via USB)"] <-- Ethernet --> NetworkSwitch["Network Switch
-    *Unmanaged*"]
-    NetworkSwitch <-- Ethernet --> Radio["Open-Mesh Radio
-    *(DHCP Server)*
-    (10.50.98.1)"] & Limelight1["Limelight 1
-    *Limelight 3G*
-    (10.50.98.X)"] & Limelight2["Limelight 2
-    *Limelight 2+*
-    (10.50.98.Y)"] & Limelight3["Limelight 3
-    *Limelight 2+*
-    (10.50.98.Z)"] & Computer["Computer
-    (10.50.98.W)
-    (172.22.11.1 via USB)"]
-    Computer <-- WiFi --> Radio
-    Computer <-- USB --> RoboRIO
     NetworkSwitch@{ shape: card}
     Computer@{ shape: tag-proc}
 ```

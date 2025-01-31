@@ -20,11 +20,11 @@ Once the installer is finished installing, you're done!
 > Although there is not much risk when using REV Hardware Client alone with Wine on Linux. Be wary when updating firmware on any devices. REV Hardware Client wasn't designed for Linux. As such, there is no guarantee that firmware updates will succeed. Use at your own risk.
 
 > [!NOTE]
-> This was tested on v1.6.6 of the installer and application. Trying to update and/or run a higher version at this current time does not appear to work as trying to do so will lead to a "Windows 10 and above is required" message
+> Before installing, make sure that your Wine prefix is set to Windows 10 or higher, not doing so will leave you with an error saying that this can only run on Windows 10 or later. If you are unsure on how to set that, I would recommend installing [Winetricks](https://gitlab.winehq.org/wine/wine/-/wikis/Winetricks) to help aid with the configuration of Wine
 
 **Requirements**
 - Linux
-- Wine v9 or later 
+- Wine v9 or later
 
 Download the installer from [here](https://docs.revrobotics.com/rev-hardware-client). The bundled version is not necessary in this case as we install that software separately.
 
